@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<!-- saved from url=(0055)file:///Users/user/Downloads/rhc-homepage_4%20copy.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RuralReady — RHC Survey Prep &amp; Certification Consulting</title>
+<style>
+  :root{
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    --navy:#0f2647;
+    --navy-2:#16345f;
+    --navy-deep:#0a1c36;
+    --gold:#d9a534;
+    --gold-2:#c8942a;
+    --gold-soft:#f3e3bd;
+    --ink:#1f2a3a;
+    --slate:#5a6879;
+    --off:#f7f6f2;
+    --card:#ffffff;
+    --line:#e7e3d8;
+    --mist:#eef2f7;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:#c9ced6;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  /* ---------- Browser chrome frame ---------- */
+  .browser{
+    max-width:1240px;
+    margin:34px auto;
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 30px 80px rgba(10,20,40,.35);
+  }
+  .chrome-bar{
+    display:flex;align-items:center;gap:14px;
+    background:#e9ebef;
+    padding:11px 16px;
+    border-bottom:1px solid #d6d9df;
+  }
+  .dots{display:flex;gap:7px}
+  .dots span{width:12px;height:12px;border-radius:50%}
+  .dots .r{background:#ff5f57}.dots .y{background:#febc2e}.dots .g{background:#28c840}
+  .addr{
+    flex:1;background:#fff;border-radius:7px;
+    padding:7px 14px;font-size:13px;color:#63707f;
+    display:flex;align-items:center;gap:8px;
+    border:1px solid #dcdfe5;
+  }
+  .addr svg{flex:none}
+  .chrome-actions{display:flex;gap:16px;color:#9aa3 af;color:#9aa3af}
+
+  /* ---------- Top navigation ---------- */
+  .nav{
+    background:var(--navy);
+    color:#fff;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:0 40px;height:76px;
+  }
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:21px;letter-spacing:.2px}
+  .brand .mark{
+    width:40px;height:40px;border-radius:10px;
+    background:linear-gradient(150deg,var(--gold),var(--gold-2));
+    display:grid;place-items:center;color:var(--navy);font-weight:900;font-size:20px;
+    box-shadow:0 4px 14px rgba(217,165,52,.4);
+  }
+  .brand .name{color:#fff}
+  .brand .name b{color:var(--gold)}
+  .menu{display:flex;gap:34px;list-style:none;font-size:15px;font-weight:500}
+  .menu a{color:#dfe6f0;text-decoration:none;transition:color .2s;position:relative;padding:6px 0}
+  .menu a:hover{color:#fff}
+  .menu a.active{color:#fff}
+  .menu a.active::after{
+    content:"";position:absolute;left:0;bottom:-2px;width:100%;height:2px;
+    background:var(--gold);border-radius:2px;
+  }
+  .nav-cta{
+    background:linear-gradient(150deg,var(--gold),var(--gold-2));
+    color:var(--navy);font-weight:700;font-size:14.5px;
+    padding:12px 22px;border-radius:8px;text-decoration:none;
+    box-shadow:0 6px 18px rgba(217,165,52,.35);
+    transition:transform .15s, box-shadow .15s;
+  }
+  .nav-cta:hover{transform:translateY(-1px);box-shadow:0 9px 22px rgba(217,165,52,.5)}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:
+      radial-gradient(1100px 500px at 88% -10%, rgba(217,165,52,.10), transparent 60%),
+      linear-gradient(180deg,#fbfaf6 0%, #f4f2ec 100%);
+    padding:74px 40px 78px;
+    display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;
+    position:relative;overflow:hidden;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:#fff;border:1px solid var(--line);
+    color:var(--navy);font-weight:600;font-size:13px;
+    padding:7px 14px;border-radius:30px;margin-bottom:22px;
+    box-shadow:0 2px 8px rgba(15,38,71,.05);
+  }
+  .eyebrow .pip{width:8px;height:8px;border-radius:50%;background:var(--gold)}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:54px;line-height:1.1;letter-spacing:-.5px;
+    color:var(--navy);font-weight:700;margin-bottom:22px;
+  }
+  .hero h1 .hl{color:var(--gold-2);position:relative;white-space:nowrap}
+  .hero p.sub{font-size:19px;color:var(--slate);max-width:540px;margin-bottom:34px}
+  .hero-cta{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+  .btn{
+    font-weight:700;font-size:16px;padding:15px 28px;border-radius:9px;
+    text-decoration:none;display:inline-flex;align-items:center;gap:9px;
+    transition:transform .15s, box-shadow .15s, background .2s;cursor:pointer;border:none;
+  }
+  .btn-gold{
+    background:linear-gradient(150deg,var(--gold),var(--gold-2));color:var(--navy);
+    box-shadow:0 8px 22px rgba(217,165,52,.38);
+  }
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(217,165,52,.5)}
+  .btn-ghost{
+    background:transparent;color:var(--navy);border:2px solid var(--navy);
+  }
+  .btn-ghost:hover{background:var(--navy);color:#fff}
+  .hero-trust{margin-top:30px;display:flex;align-items:center;gap:14px;color:var(--slate);font-size:13.5px}
+  .hero-trust .stars{color:var(--gold);letter-spacing:2px;font-size:15px}
+  .hero-trust b{color:var(--navy)}
+
+  /* ---------- Hero dashboard graphic ---------- */
+  .dash{
+    background:#fff;border-radius:18px;padding:22px;
+    box-shadow:0 26px 60px rgba(15,38,71,.18);
+    border:1px solid #eceadf;position:relative;
+  }
+  .dash::before{
+    content:"";position:absolute;inset:-14px -14px auto auto;width:120px;height:120px;
+    background:radial-gradient(circle,rgba(217,165,52,.25),transparent 70%);z-index:-1;
+  }
+  .dash-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+  .dash-head .who{display:flex;align-items:center;gap:11px}
+  .dash-head .avatar{
+    width:38px;height:38px;border-radius:10px;background:var(--navy);
+    display:grid;place-items:center;color:var(--gold);font-weight:800;font-size:16px;
+  }
+  .dash-head .who small{display:block;color:var(--slate);font-size:11.5px;font-weight:600}
+  .dash-head .who strong{font-size:14.5px;color:var(--navy)}
+  .live{
+    display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;
+    color:#1a7f4b;background:#e6f5ec;padding:5px 11px;border-radius:20px;
+  }
+  .live .dot{width:7px;height:7px;border-radius:50%;background:#25b565;box-shadow:0 0 0 3px rgba(37,181,101,.2)}
+  .score-wrap{display:flex;align-items:center;gap:20px;background:var(--off);border-radius:14px;padding:18px;margin-bottom:16px}
+  .ring{position:relative;width:98px;height:98px;flex:none}
+  .ring svg{transform:rotate(-90deg)}
+  .ring .val{
+    position:absolute;inset:0;display:grid;place-items:center;flex-direction:column;
+    font-weight:800;color:var(--navy);font-size:26px;line-height:1;
+  }
+  .ring .val small{font-size:11px;color:var(--slate);font-weight:600;margin-top:3px}
+  .score-copy strong{color:var(--navy);font-size:15px;display:block}
+  .score-copy span{color:var(--slate);font-size:13px}
+  .score-copy .tag{display:inline-block;margin-top:8px;background:var(--gold-soft);color:var(--gold-2);font-weight:700;font-size:11.5px;padding:4px 10px;border-radius:6px}
+  .checks{display:flex;flex-direction:column;gap:10px}
+  .check{display:flex;align-items:center;gap:12px;font-size:13.5px;color:var(--ink)}
+  .check .ic{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;flex:none;font-size:13px;font-weight:800}
+  .check .ok{background:#e6f5ec;color:#1a7f4b}
+  .check .warn{background:#fdf1dc;color:var(--gold-2)}
+  .check .bar{flex:1;height:7px;background:var(--mist);border-radius:6px;overflow:hidden}
+  .check .bar i{display:block;height:100%;border-radius:6px}
+  .check .bar .fok{background:linear-gradient(90deg,#37b06e,#25b565)}
+  .check .bar .fw{background:linear-gradient(90deg,var(--gold),var(--gold-2))}
+  .check .pct{font-size:12px;font-weight:700;color:var(--slate);width:34px;text-align:right}
+
+  /* ---------- Section shells ---------- */
+  section{padding:78px 40px}
+  .sec-head{text-align:center;max-width:680px;margin:0 auto 50px}
+  .sec-head .kick{color:var(--gold-2);font-weight:800;letter-spacing:1.5px;font-size:13px;text-transform:uppercase}
+  .sec-head h2{font-family:var(--serif);color:var(--navy);font-size:38px;line-height:1.15;letter-spacing:-.3px;margin:12px 0 14px;font-weight:700}
+  .sec-head p{color:var(--slate);font-size:17px}
+
+  /* ---------- Different cards ---------- */
+  .diff{background:#fff}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;max-width:1080px;margin:0 auto}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:34px 30px;transition:transform .2s, box-shadow .2s, border-color .2s;
+    position:relative;overflow:hidden;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:0 20px 44px rgba(15,38,71,.12);border-color:var(--gold)}
+  .card .badge{
+    width:58px;height:58px;border-radius:14px;margin-bottom:20px;
+    background:linear-gradient(150deg,var(--navy),var(--navy-2));
+    display:grid;place-items:center;box-shadow:0 8px 20px rgba(15,38,71,.25);
+  }
+  .card:nth-child(2) .badge{background:linear-gradient(150deg,var(--gold),var(--gold-2))}
+  .card h3{color:var(--navy);font-size:20px;margin-bottom:10px;font-weight:750;font-weight:700}
+  .card p{color:var(--slate);font-size:15px}
+  .card .num{position:absolute;top:20px;right:24px;font-size:46px;font-weight:800;color:#f0ece0;line-height:1}
+
+  /* ---------- Two paths ---------- */
+  .paths{background:linear-gradient(180deg,#fbfaf6 0%, #f2efe7 100%)}
+  .path-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;max-width:920px;margin:0 auto;align-items:stretch}
+  .path{
+    background:#fff;border:1px solid var(--line);border-radius:18px;
+    padding:38px 34px;position:relative;display:flex;flex-direction:column;
+    transition:transform .2s, box-shadow .2s;
+  }
+  .path:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(15,38,71,.10)}
+  .path.feature{border:2px solid var(--gold);box-shadow:0 22px 54px rgba(15,38,71,.14)}
+  .ribbon{
+    position:absolute;top:-14px;left:50%;transform:translateX(-50%);
+    background:linear-gradient(150deg,var(--gold),var(--gold-2));color:var(--navy);
+    font-weight:800;font-size:12px;padding:6px 18px;border-radius:20px;letter-spacing:.4px;
+    white-space:nowrap;box-shadow:0 6px 16px rgba(217,165,52,.4);
+  }
+  .path .kind{font-size:12.5px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:6px}
+  .path.self .kind{color:var(--slate)}
+  .path.feature .kind{color:var(--gold-2)}
+  .path .picon{
+    width:52px;height:52px;border-radius:13px;display:grid;place-items:center;margin-bottom:16px;
+  }
+  .path.self .picon{background:linear-gradient(150deg,var(--navy),var(--navy-2))}
+  .path.feature .picon{background:linear-gradient(150deg,var(--gold),var(--gold-2))}
+  .path h3{color:var(--navy);font-size:23px;font-weight:700;margin-bottom:6px}
+  .path .lead{color:var(--slate);font-size:14.5px;margin-bottom:6px}
+  .path .feat{list-style:none;display:flex;flex-direction:column;gap:13px;margin:22px 0 26px}
+  .path .feat li{display:flex;gap:11px;align-items:flex-start;font-size:14.5px;color:var(--ink)}
+  .path .feat li svg{flex:none;margin-top:3px}
+  .path .feat li.muted{color:#aeb6c1}
+  .path .foot-note{color:var(--slate);font-size:13px;margin-bottom:18px}
+  .path .btn{width:100%;justify-content:center;margin-top:auto}
+
+  /* ---------- Stat strip ---------- */
+  .stats{
+    background:
+      radial-gradient(700px 300px at 15% 120%, rgba(217,165,52,.18), transparent 60%),
+      linear-gradient(160deg,var(--navy) 0%, var(--navy-deep) 100%);
+    color:#fff;padding:60px 40px;
+  }
+  .stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:980px;margin:0 auto;text-align:center}
+  .stat .big{font-size:52px;font-weight:800;color:var(--gold);line-height:1;letter-spacing:-1px}
+  .stat .lbl{color:#cdd8e8;font-size:15.5px;margin-top:10px}
+  .stat-div{width:1px;background:rgba(255,255,255,.12)}
+
+  /* ---------- Clients + testimonial ---------- */
+  .clients{background:var(--off)}
+  .logos{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;max-width:1000px;margin:0 auto 52px}
+  .logo{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:18px 26px;display:flex;align-items:center;gap:11px;color:var(--navy);
+    font-weight:700;font-size:15px;min-width:190px;justify-content:center;opacity:.9;
+  }
+  .logo .lm{width:26px;height:26px;border-radius:7px;background:var(--gold-soft);display:grid;place-items:center;color:var(--gold-2);font-weight:900;font-size:13px}
+  .quote{
+    max-width:820px;margin:0 auto;background:#fff;border:1px solid var(--line);
+    border-radius:20px;padding:44px 48px;text-align:center;position:relative;
+    box-shadow:0 14px 40px rgba(15,38,71,.07);
+  }
+  .quote .mark{font-size:70px;color:var(--gold);line-height:.6;font-family:Georgia,serif;opacity:.5}
+  .quote blockquote{font-family:var(--serif);font-size:23px;color:var(--navy);line-height:1.55;font-weight:500;font-style:italic;margin:6px 0 24px}
+  .quote .who{display:flex;align-items:center;justify-content:center;gap:14px}
+  .quote .who .av{width:50px;height:50px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-weight:800;font-size:18px}
+  .quote .who .t{text-align:left}
+  .quote .who .t strong{display:block;color:var(--navy);font-size:15.5px}
+  .quote .who .t span{color:var(--slate);font-size:13.5px}
+  .quote .stars{color:var(--gold);letter-spacing:3px;margin-bottom:8px;font-size:17px}
+
+  /* ---------- CTA band ---------- */
+  .cta-band{background:#fff;text-align:center}
+  .cta-inner{
+    max-width:900px;margin:0 auto;
+    background:linear-gradient(160deg,var(--navy),var(--navy-2));
+    border-radius:22px;padding:52px 40px;color:#fff;position:relative;overflow:hidden;
+  }
+  .cta-inner::after{content:"";position:absolute;right:-40px;bottom:-60px;width:220px;height:220px;background:radial-gradient(circle,rgba(217,165,52,.25),transparent 70%)}
+  .cta-inner h2{font-family:var(--serif);font-weight:700;font-size:34px;margin-bottom:12px;letter-spacing:-.3px}
+  .cta-inner p{color:#cdd8e8;font-size:17px;margin-bottom:28px}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy-deep);color:#c3cede;padding:56px 40px 26px}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:40px;max-width:1120px;margin:0 auto 36px}
+  footer .brand{margin-bottom:16px}
+  footer .about{font-size:14px;color:#9fb0c6;max-width:290px}
+  footer h4{color:#fff;font-size:14px;letter-spacing:.5px;margin-bottom:16px;text-transform:uppercase;font-size:12.5px;letter-spacing:1px}
+  footer ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+  footer ul a{color:#a9b8cc;text-decoration:none;font-size:14.5px;transition:color .2s}
+  footer ul a:hover{color:var(--gold)}
+  .foot-contact li{display:flex;align-items:center;gap:10px;font-size:14.5px;margin-bottom:11px;color:#bccadd}
+  .foot-contact .ic{color:var(--gold)}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.1);max-width:1120px;margin:0 auto;padding-top:22px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#8195ae;flex-wrap:wrap;gap:10px}
+  .foot-bottom .g{color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="browser">
+  <!-- Browser chrome -->
+  <div class="chrome-bar">
+    <div class="dots"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+    <div class="addr">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M6 10V8a6 6 0 1112 0v2m-13 0h14a1 1 0 011 1v8a1 1 0 01-1 1H5a1 1 0 01-1-1v-8a1 1 0 011-1z" stroke="#1a7f4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      https://www.ruralready.health
+    </div>
+    <div class="chrome-actions">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="#9aa3af" stroke-width="2" stroke-linecap="round"></path></svg>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="brand">
+      <div class="mark">R</div>
+      <div class="name">Rural<b>Ready</b></div>
+    </div>
+    <ul class="menu">
+      <li><a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#" class="active">Home</a></li>
+      <li><a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#">About Us</a></li>
+      <li><a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#">Services</a></li>
+      <li><a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#">Pricing</a></li>
+      <li><a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#">Clients</a></li>
+      <li><a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#">Contact Us</a></li>
+    </ul>
+    <a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#" class="nav-cta">Free Readiness Check →</a>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-left">
+      <span class="eyebrow"><span class="pip"></span> RHC Certification · 42 CFR Part 491</span>
+      <h1>Become a Certified <span class="hl">Rural Health Clinic</span> — Faster and for Less.</h1>
+      <p class="sub">Customized, user-friendly tools — paired with expert consultants — guide your clinic through RHC certification in a fraction of the traditional time and cost.</p>
+      <div class="hero-cta">
+        <a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#" class="btn btn-gold">Start Your Assessment →</a>
+        <a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#" class="btn btn-ghost">See How It Works</a>
+      </div>
+      <div class="hero-trust">
+        <span class="stars">★★★★★</span>
+        <span><b>Trusted</b> by independent &amp; community clinics across rural America</span>
+      </div>
+    </div>
+
+    <!-- AI Survey Agent dashboard -->
+    <div class="hero-right">
+      <div class="dash">
+        <div class="dash-head">
+          <div class="who">
+            <div class="avatar">AI</div>
+            <div><strong>AI Survey Agent</strong><small>Mock Survey · Appendix G</small></div>
+          </div>
+          <span class="live"><span class="dot"></span> RUNNING</span>
+        </div>
+
+        <div class="score-wrap">
+          <div class="ring">
+            <svg width="98" height="98">
+              <circle cx="49" cy="49" r="42" stroke="#eceadf" stroke-width="11" fill="none"></circle>
+              <circle cx="49" cy="49" r="42" stroke="#d9a534" stroke-width="11" fill="none" stroke-linecap="round" stroke-dasharray="264" stroke-dashoffset="47"></circle>
+            </svg>
+            <div class="val">82%<small>READY</small></div>
+          </div>
+          <div class="score-copy">
+            <strong>Readiness Scorecard</strong>
+            <span>12 of 14 conditions met</span>
+            <span class="tag">2 items need attention</span>
+          </div>
+        </div>
+
+        <div class="checks">
+          <div class="check">
+            <span class="ic ok">✓</span>
+            <span style="width:118px">Staffing &amp; §491.8</span>
+            <span class="bar"><i class="fok" style="width:96%"></i></span>
+            <span class="pct">96%</span>
+          </div>
+          <div class="check">
+            <span class="ic ok">✓</span>
+            <span style="width:118px">Patient Records</span>
+            <span class="bar"><i class="fok" style="width:100%"></i></span>
+            <span class="pct">100%</span>
+          </div>
+          <div class="check">
+            <span class="ic warn">!</span>
+            <span style="width:118px">Emergency Prep</span>
+            <span class="bar"><i class="fw" style="width:64%"></i></span>
+            <span class="pct">64%</span>
+          </div>
+          <div class="check">
+            <span class="ic warn">!</span>
+            <span style="width:118px">Program Eval</span>
+            <span class="bar"><i class="fw" style="width:71%"></i></span>
+            <span class="pct">71%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- How we're different -->
+  <section class="diff">
+    <div class="sec-head">
+      <div class="kick">How We're Different</div>
+      <h2>Human expertise, amplified by AI</h2>
+      <p>Traditional consulting is slow and expensive. We pair proven surveyors with proprietary tools so your clinic gets to survey-ready sooner — and pays less to get there.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="num">01</span>
+        <div class="badge">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" stroke="#d9a534" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <h3>AI Agent Surveyor</h3>
+        <p>Tools tailored to your clinic do the heavy lifting: we build out your document folders, review photos and videos of your physical plant, and check every room, log, and record like a real on-site surveyor — then hand you a clear readiness score before survey day.</p>
+      </div>
+      <div class="card">
+        <span class="num">02</span>
+        <div class="badge">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z" stroke="#0f2647" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <h3>AI Compliance Tools</h3>
+        <p>Automated tools draft your policy manual, organize documentation, track logs, and flag compliance gaps in real time — turning weeks of paperwork into a guided, click-through workflow.</p>
+      </div>
+      <div class="card">
+        <span class="num">03</span>
+        <div class="badge">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zm14 10v-2a4 4 0 00-3-3.87M16 3.13A4 4 0 0116 11" stroke="#d9a534" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <h3>Expert Consultants</h3>
+        <p>Real people who've been through RHC surveys stay by your side — reviewing findings, preparing your team for interviews, and guiding you all the way to certification day.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Two paths -->
+  <section class="paths">
+    <div class="sec-head">
+      <div class="kick">Two Ways To Get Ready</div>
+      <h2>Choose the path that fits your clinic</h2>
+      <p>Run it yourself with our AI-powered tools, or bring in expert consultants for a fully guided experience. Same platform — you decide how much help you want.</p>
+    </div>
+    <div class="path-grid">
+
+      <!-- Self-serve -->
+      <div class="path self">
+        <div class="kind">Self-Serve</div>
+        <div class="picon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z" stroke="#d9a534" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <h3>AI-Powered, On Your Own</h3>
+        <p class="lead">For hands-on teams who want to move at their own pace and control their own budget.</p>
+        <ul class="feat">
+          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#f3e3bd"></circle><path d="M8 12.5l2.5 2.5L16 9" stroke="#c8942a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg> Full access to the AI Survey Agent &amp; on-demand mock surveys</li>
+          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#f3e3bd"></circle><path d="M8 12.5l2.5 2.5L16 9" stroke="#c8942a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg> Automated policy, documentation &amp; folder build-out tools</li>
+          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#f3e3bd"></circle><path d="M8 12.5l2.5 2.5L16 9" stroke="#c8942a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg> Readiness scorecard that flags gaps in real time</li>
+          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#f3e3bd"></circle><path d="M8 12.5l2.5 2.5L16 9" stroke="#c8942a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg> Upload photos &amp; videos for automated physical-plant review</li>
+        </ul>
+        <p class="foot-note">Best for clinics with in-house compliance experience.</p>
+        <a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#" class="btn btn-ghost">Start Self-Serve →</a>
+      </div>
+
+      <!-- Guided -->
+      <div class="path feature">
+        <div class="ribbon">Most Guided</div>
+        <div class="kind">AI + Expert Consultants</div>
+        <div class="picon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zm14 10v-2a4 4 0 00-3-3.87M16 3.13A4 4 0 0116 11" stroke="#0f2647" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </div>
+        <h3>Fully Guided, Done With You</h3>
+        <p class="lead">For clinics that want a proven expert by their side from day one to survey day.</p>
+        <ul class="feat">
+          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#0f2647"></circle><path d="M8 12.5l2.5 2.5L16 9" stroke="#d9a534" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg> <span><strong style="font-weight:700">Everything in Self-Serve</strong>, plus a dedicated RHC consultant</span></li>
+          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#0f2647"></circle><path d="M8 12.5l2.5 2.5L16 9" stroke="#d9a534" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg> Hands-on review of your documents, photos &amp; videos</li>
+          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#0f2647"></circle><path d="M8 12.5l2.5 2.5L16 9" stroke="#d9a534" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg> Staff interview coaching &amp; on-site survey-day prep</li>
+          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" fill="#0f2647"></circle><path d="M8 12.5l2.5 2.5L16 9" stroke="#d9a534" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg> A guide who takes you all the way to certification</li>
+        </ul>
+        <p class="foot-note">Best for clinics that want the highest confidence, first time out.</p>
+        <a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#" class="btn btn-gold">Talk to a Consultant →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Stat strip -->
+  <section class="stats">
+    <div class="stat-row">
+      <div class="stat"><div class="big">60%</div><div class="lbl">Less prep time vs. the traditional timeline</div></div>
+      <div class="stat-div"></div>
+      <div class="stat"><div class="big">40%</div><div class="lbl">Lower cost than conventional consulting</div></div>
+      <div class="stat-div"></div>
+      <div class="stat"><div class="big">100%</div><div class="lbl">Survey-ready with confidence, guided end to end</div></div>
+    </div>
+  </section>
+
+  <!-- Clients + testimonial -->
+  <section class="clients">
+    <div class="sec-head">
+      <div class="kick">Trusted By Rural Providers</div>
+      <h2>Clinics we've proudly guided to certification</h2>
+    </div>
+    <div class="logos">
+      <div class="logo"><span class="lm">P</span> Prairie Family Care</div>
+      <div class="logo"><span class="lm">H</span> Heartland Health</div>
+      <div class="logo"><span class="lm">C</span> Cedar Creek Clinic</div>
+      <div class="logo"><span class="lm">V</span> Valley Community Med</div>
+    </div>
+    <div class="quote">
+      <div class="mark">“</div>
+      <div class="stars">★★★★★</div>
+      <blockquote>RuralReady's AI agent caught gaps we never would have found on our own, and their consultants walked us through every fix. We passed our survey the first time — months ahead of schedule.</blockquote>
+      <div class="who">
+        <div class="av">DM</div>
+        <div class="t">
+          <strong>Dana Mitchell, RN</strong>
+          <span>Administrator · Prairie Family Care, Oklahoma</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section class="cta-band">
+    <div class="cta-inner">
+      <h2>Ready to see where your clinic stands?</h2>
+      <p>Run a free AI readiness check and get a personalized certification roadmap in minutes.</p>
+      <a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#" class="btn btn-gold">Start Your Free Readiness Check →</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="foot-grid">
+      <div>
+        <div class="brand">
+          <div class="mark">R</div>
+          <div class="name">Rural<b>Ready</b></div>
+        </div>
+        <p class="about">AI-powered survey preparation and expert consulting that helps independent and community clinics become certified Rural Health Clinics — faster, and for less.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#">About Us</a></li>
+          <li><a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#">Services</a></li>
+          <li><a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#">Pricing</a></li>
+          <li><a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#">Clients</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#">Free Readiness Check</a></li>
+          <li><a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#">RHC Certification Guide</a></li>
+          <li><a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#">How It Works</a></li>
+          <li><a href="file:///Users/user/Downloads/rhc-homepage_4%20copy.html#">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <ul class="foot-contact">
+          <li><span class="ic">✉</span> hello@ruralready.health</li>
+          <li><span class="ic">✆</span> (918) 555-0142</li>
+          <li><span class="ic">⌂</span> Tulsa, Oklahoma</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 RuralReady Health, LLC. All rights reserved.</span>
+      <span>Privacy Policy · Terms · <span class="g">Built for rural care.</span></span>
+    </div>
+  </footer>
+</div>
+
+
+</body></html>
